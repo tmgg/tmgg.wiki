@@ -1,0 +1,1 @@
+windows 上启动 kettle 目录下的Carte.bat。 为了避免乱码，建议在该文件前增加 set OPT= -Dfile.encoding=utf-8
