@@ -30,7 +30,7 @@ tmgg:
     password: "cluster"
 ```
 
-## 界面操作
-# 启动项目后，会在左侧菜单看到kettle菜单
+# 界面操作
+## 启动项目后，会在左侧菜单看到kettle菜单
 
 
