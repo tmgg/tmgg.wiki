@@ -10,4 +10,5 @@ Welcome to the tmgg wiki!
 ## antd v4
 https://4x-ant-design.antgroup.com/components/overview-cn/
 
-## pro-table v1
+## 表格 pro-table v1
+https://tmgg.github.io/pro-components/
