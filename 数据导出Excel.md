@@ -1,4 +1,4 @@
-主要时写一个map，key为Excel中的列名，值为一个函数，方便自定义
+主要写一个map，key为Excel中的列名，值为一个函数，方便自定义
 
 ```java
         Map<String, Function<SysUser,Object>> columns = new LinkedHashMap<>();
