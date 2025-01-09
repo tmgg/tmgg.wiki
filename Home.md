@@ -9,5 +9,4 @@ Welcome to the tmgg wiki!
 ## antd 
 https://antgroup.com/components/overview-cn/
 
-## 表格 pro-table v1
-https://tmgg.github.io/pro-components/
+
